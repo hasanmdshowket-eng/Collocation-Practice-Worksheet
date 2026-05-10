@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C1 Collocation Transformation Worksheet · 20 Academic Upgrades | Week 1</title>
+    <style>
+        :root {
+            --deep-blue: #0a1628;
+            --navy: #0f1f3d;
+            --royal-blue: #1a3a6b;
+            --steel-blue: #2c5f9e;
+            --sky-blue: #4a90d9;
+            --light-blue: #7ab8f5;
+            --ice-blue: #b8d9f8;
+            --white: #ffffff;
+            --off-white: #f0f5fb;
+            --pale-blue: #e2edf9;
+            --accent-glow: #5ba0f5;
+            --gold: #d4a853;
+            --download-green: #27ae60;
+            --card-shadow: 0 4px 24px rgba(15, 31, 61, 0.08);
+            --card-hover-shadow: 0 12px 36px rgba(15, 31, 61, 0.14);
+            --text-dark: #0a1628;
+            --text-mid: #1a3a6b;
+            --text-light: #4a6a9a;
+            --section-accent: #1a3a6b;
+            --textarea-bg: #fafcfe;
+            --textarea-border: #c8d8ed;
+            --textarea-focus: #4a90d9;
+            --correct-bg: #eafaf1;
+            --correct-border: #2ecc71;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', 'Georgia', 'Palatino Linotype', 'Book Antiqua', 'Palatino', serif;
+            background: linear-gradient(155deg, #e9f1fb 0%, #f4f8fd 20%, #ffffff 45%, #eef4fa 70%, #d9e6f3 100%);
+            background-attachment: fixed;
+            color: var(--text-dark);
+            min-height: 100vh;
+            line-height: 1.6;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .bg-shapes {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .bg-shape {
+            position: absolute;
+            opacity: 0.04;
+        }
+        .bg-shape.shape1 {
+            top: -90px;
+            right: -50px;
+            width: 480px;
+            height: 480px;
+            background: radial-gradient(circle, #1a3a6b 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .bg-shape.shape2 {
+            bottom: -110px;
+            left: -70px;
+            width: 580px;
+            height: 580px;
+            background: radial-gradient(circle, #2c5f9e 0%, transparent 68%);
+            border-radius: 50%;
+        }
+        .bg-shape.shape3 {
+            top: 50%;
+            left: 50%;
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle, #4a90d9 0%, transparent 65%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .bg-shape.shape4 {
+            top: 18%;
+            right: 12%;
+            width: 140px;
+            height: 140px;
+            border: 3px solid rgba(26, 58, 107, 0.08);
+            border-radius: 30% 70% 50% 50% / 40% 50% 60% 60%;
+            transform: rotate(28deg);
+        }
+        .bg-shape.shape5 {
+            bottom: 22%;
+            left: 8%;
+            width: 130px;
+            height: 130px;
+            border: 3px solid rgba(44, 95, 158, 0.07);
+            border-radius: 60% 40% 55% 45% / 50% 55% 45% 50%;
+            transform: rotate(-16deg);
+        }
+
+        .main-container {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px 24px 40px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #0a1628 0%, #0f1f3d 30%, #1a3a6b 60%, #0f1f3d 100%);
+            color: var(--white);
+            padding: 28px 36px;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 40px rgba(10, 22, 40, 0.30);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .header::after {
+            content: '';
+            position: absolute;
+            top: -40px;
+            right: -50px;
+            width: 230px;
+            height: 230px;
+            background: radial-gradient(circle, rgba(74, 144, 217, 0.28) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .header-content h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            position: relative;
+            z-index: 2;
+        }
+        .header-content .subtitle {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.8);
+            letter-spacing: 0.4px;
+            margin-top: 4px;
+            position: relative;
+            z-index: 2;
+        }
+        .header-badges {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+            position: relative;
+            z-index: 2;
+        }
+        .badge {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 5px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            white-space: nowrap;
+        }
+
+        /* Download bar */
+        .download-bar {
+            background: #fff;
+            border-radius: 16px;
+            padding: 18px 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--card-shadow);
+            border: 2px solid var(--download-green);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+        .download-bar .info-text {
+            font-size: 0.93rem;
+            color: #1a3a6b;
+            flex: 1;
+            min-width: 220px;
+        }
+        .btn-download {
+            background: linear-gradient(135deg, #27ae60, #2ecc71);
+            color: #fff;
+            border: none;
+            padding: 14px 32px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 28px;
+            cursor: pointer;
+            letter-spacing: 0.5px;
+            font-family: 'Times New Roman', 'Georgia', serif;
+            box-shadow: 0 6px 22px rgba(39, 174, 96, 0.28);
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            border: 2px solid rgba(255, 255, 255, 0.20);
+        }
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(39, 174, 96, 0.38);
+            background: linear-gradient(135deg, #219a52, #27ae60);
+        }
+
+        /* Section card */
+        .section-card {
+            background: var(--white);
+            border-radius: 18px;
+            margin-bottom: 22px;
+            padding: 26px 30px;
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(26, 58, 107, 0.06);
+            transition: all 0.3s ease;
+        }
+        .section-card:hover {
+            box-shadow: var(--card-hover-shadow);
+            border-color: rgba(74, 144, 217, 0.14);
+        }
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #e8eef6;
+        }
+        .section-number {
+            width: 44px;
+            height: 44px;
+            background: linear-gradient(135deg, #0f1f3d, #1a3a6b);
+            color: #fff;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--section-accent);
+            letter-spacing: 0.3px;
+        }
+
+        /* Collocation grid */
+        .colloc-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 10px;
+            margin: 14px 0;
+        }
+        .colloc-card {
+            background: #f8fafd;
+            border: 1px solid #e0e8f2;
+            border-radius: 10px;
+            padding: 12px 15px;
+            font-size: 0.9rem;
+            color: #1a3a6b;
+            transition: all 0.2s ease;
+            cursor: default;
+        }
+        .colloc-card:hover {
+            border-color: #4a90d9;
+            background: #f0f7ff;
+            box-shadow: 0 3px 12px rgba(74, 144, 217, 0.10);
+        }
+        .colloc-card .colloc-phrase {
+            font-weight: 700;
+            font-size: 0.95rem;
+            display: block;
+            margin-bottom: 3px;
+        }
+        .colloc-card .colloc-meaning {
+            font-size: 0.8rem;
+            color: #4a6a9a;
+            font-style: italic;
+        }
+
+        /* Example boxes */
+        .example-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin: 10px 0;
+        }
+        .example-box {
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 0.93rem;
+        }
+        .example-basic {
+            background: #fef9f0;
+            border-left: 4px solid #e74c3c;
+            color: #8b4513;
+        }
+        .example-upgraded {
+            background: #eafaf1;
+            border-left: 4px solid #2ecc71;
+            color: #1a3a6b;
+            font-weight: 600;
+        }
+        .example-label {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        /* Exercise block */
+        .exercise-item {
+            background: #fafcfe;
+            border: 1px solid #e0e8f2;
+            border-radius: 12px;
+            padding: 16px 18px;
+            margin-bottom: 12px;
+            transition: all 0.3s ease;
+        }
+        .exercise-item:hover {
+            border-color: #b8d0e8;
+            box-shadow: 0 3px 12px rgba(15, 31, 61, 0.06);
+        }
+        .exercise-item.answered {
+            border-color: #4a90d9;
+            background: #f8fbff;
+        }
+        .exercise-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            flex-wrap: wrap;
+        }
+        .exercise-num {
+            width: 34px;
+            height: 34px;
+            background: #1a3a6b;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        .target-colloc {
+            display: inline-block;
+            background: #e0eaf5;
+            color: #1a3a6b;
+            padding: 3px 10px;
+            border-radius: 10px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.3px;
+        }
+        .basic-sentence {
+            font-size: 0.93rem;
+            color: #4a6a9a;
+            font-style: italic;
+            margin-bottom: 6px;
+        }
+        .basic-sentence strong {
+            color: #2c5f9e;
+        }
+        .answer-input {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1.5px solid #d8e2f0;
+            border-radius: 8px;
+            font-family: 'Times New Roman', 'Georgia', serif;
+            font-size: 0.95rem;
+            color: #1a2a40;
+            transition: all 0.3s ease;
+            background: #fff;
+        }
+        .answer-input:focus {
+            outline: none;
+            border-color: #4a90d9;
+            box-shadow: 0 0 0 3px rgba(74, 144, 217, 0.08);
+            background: #fff;
+        }
+        .answer-input::placeholder {
+            color: #c0cfdf;
+            font-style: italic;
+            font-size: 0.88rem;
+        }
+        .answer-input.correct {
+            border-color: #2ecc71;
+            background: #eafaf1;
+        }
+        .answer-input.incorrect {
+            border-color: #e74c3c;
+            background: #fef5f5;
+        }
+
+        /* Progress */
+        .progress-wrap {
+            background: #fff;
+            border-radius: 14px;
+            padding: 14px 18px;
+            margin-bottom: 18px;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            border: 1px solid rgba(26, 58, 107, 0.06);
+        }
+        .progress-bar-outer {
+            flex: 1;
+            height: 10px;
+            background: #e2edf9;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .progress-bar-inner {
+            height: 100%;
+            background: linear-gradient(90deg, #1a3a6b, #2c5f9e, #4a90d9);
+            border-radius: 10px;
+            transition: width 0.4s ease;
+            width: 0%;
+        }
+        .progress-text {
+            font-size: 0.85rem;
+            color: var(--text-mid);
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        /* Buttons row */
+        .buttons-row {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        .btn-check {
+            background: #1a3a6b;
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 24px;
+            cursor: pointer;
+            font-family: 'Times New Roman', 'Georgia', serif;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+        .btn-check:hover {
+            background: #2c5f9e;
+            transform: translateY(-1px);
+        }
+        .btn-reveal {
+            background: #fff;
+            color: #1a3a6b;
+            border: 2px solid #1a3a6b;
+            padding: 12px 30px;
+            font-size: 1rem;
+            font-weight: 700;
+            border-radius: 24px;
+            cursor: pointer;
+            font-family: 'Times New Roman', 'Georgia', serif;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+        .btn-reveal:hover {
+            background: #f0f5fb;
+        }
+        .btn-reset {
+            background: #fff;
+            color: #4a6a9a;
+            border: 2px solid #d8e2f0;
+            padding: 12px 30px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 24px;
+            cursor: pointer;
+            font-family: 'Times New Roman', 'Georgia', serif;
+            letter-spacing: 0.5px;
+            transition: all 0.3s;
+        }
+        .btn-reset:hover {
+            border-color: #4a6a9a;
+            background: #f8fafd;
+        }
+
+        /* Score summary */
+        .score-summary {
+            text-align: center;
+            padding: 18px;
+            margin-top: 16px;
+            background: #f0f5fb;
+            border-radius: 14px;
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #1a3a6b;
+            display: none;
+        }
+        .score-summary.show {
+            display: block;
+        }
+
+        /* Toast */
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #27ae60;
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-family: 'Times New Roman', 'Georgia', serif;
+            z-index: 999;
+            box-shadow: 0 8px 30px rgba(39, 174, 96, 0.40);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+        }
+        .toast.show {
+            opacity: 1;
+        }
+
+        @media (max-width: 768px) {
+            .section-card {
+                padding: 16px 14px;
+            }
+            .example-pair {
+                grid-template-columns: 1fr;
+            }
+            .colloc-grid {
+                grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            }
+            .buttons-row {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media print {
+            body {
+                background: #fff;
+            }
+            .bg-shapes,
+            .btn-download,
+            .btn-check,
+            .btn-reveal,
+            .btn-reset,
+            .toast,
+            .download-bar,
+            .progress-wrap {
+                display: none !important;
+            }
+            .answer-input {
+                border: 1px solid #ccc;
+                background: #fff;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-shapes">
+        <div class="bg-shape shape1"></div>
+        <div class="bg-shape shape2"></div>
+        <div class="bg-shape shape3"></div>
+        <div class="bg-shape shape4"></div>
+        <div class="bg-shape shape5"></div>
+    </div>
+
+    <div class="main-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-content">
+                <h1>📝 C1 Collocation Transformation Worksheet</h1>
+                <p class="subtitle">Week 1 · From Basic to Academic: Upgrade 20 Sentences Using Target Collocations</p>
+                <div class="header-badges">
+                    <span class="badge">20 Collocations</span>
+                    <span class="badge">Apply · Analyse · Implement</span>
+                    <span class="badge">Downloadable Answer Sheet</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Download Bar -->
+        <div class="download-bar">
+            <div class="info-text">
+                <strong>📥 Answer Sheet:</strong> Complete the 20 transformations below, then click to download a <strong>Word document</strong> containing both your answers and the model answer key for comparison.
+            </div>
+            <button class="btn-download" onclick="downloadWordAnswerSheet()" title="Download answer sheet as Word document">
+                📄 Download Answer Sheet (.doc)
+            </button>
+        </div>
+
+        <!-- Progress -->
+        <div class="progress-wrap">
+            <span style="font-size:0.85rem;font-weight:600;color:#1a3a6b;">📊 Progress:</span>
+            <div class="progress-bar-outer">
+                <div class="progress-bar-inner" id="progressBar"></div>
+            </div>
+            <span class="progress-text" id="progressText">0 / 20 completed</span>
+        </div>
+
+        <!-- Collocation Reference -->
+        <div class="section-card">
+            <div class="section-header">
+                <div class="section-number">📋</div>
+                <div class="section-title">Target Collocations & Meanings</div>
+            </div>
+            <p style="font-size:0.9rem;color:#4a6a9a;margin-bottom:14px;">Refer to this quick‑reference grid while completing the transformations below. Each collocation appears in one exercise.</p>
+            <div class="colloc-grid" id="collocGrid"></div>
+        </div>
+
+        <!-- Example Section -->
+        <div class="section-card">
+            <div class="section-header">
+                <div class="section-number">💡</div>
+                <div class="section-title">How It Works: Basic → Upgraded</div>
+            </div>
+            <p style="font-size:0.9rem;color:#4a6a9a;margin-bottom:10px;">Study the two examples, then apply the same method to all 20 exercises.</p>
+            <div class="example-pair">
+                <div class="example-box example-basic">
+                    <div class="example-label">❌ Basic</div>
+                    He strongly disagreed with the proposal.
+                </div>
+                <div class="example-box example-upgraded">
+                    <div class="example-label">✅ Upgraded (take strong exception to)</div>
+                    He <em>took strong exception to</em> the proposal.
+                </div>
+            </div>
+            <div class="example-pair">
+                <div class="example-box example-basic">
+                    <div class="example-label">❌ Basic</div>
+                    The new policy caused many problems.
+                </div>
+                <div class="example-box example-upgraded">
+                    <div class="example-label">✅ Upgraded (give rise to)</div>
+                    The new policy <em>gave rise to</em> numerous challenges.
+                </div>
+            </div>
+        </div>
+
+        <!-- Exercise Section -->
+        <div class="section-card" id="exerciseSection">
+            <div class="section-header">
+                <div class="section-number">✏️</div>
+                <div class="section-title">Transformation Exercises (1–20)</div>
+            </div>
+            <p style="font-size:0.9rem;color:#4a6a9a;margin-bottom:16px;">
+                <strong>Instructions:</strong> Rewrite each <em>basic sentence</em> using the <strong>target collocation</strong> provided. Maintain the original meaning while elevating the register to C1 academic standard. Write your upgraded sentence in the input field.
+            </p>
+            <div id="exercisesContainer"></div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="buttons-row">
+            <button class="btn-check" onclick="checkAllAnswers()">✅ Check My Answers</button>
+            <button class="btn-reveal" onclick="revealAllAnswers()">🔍 Reveal Model Answers</button>
+            <button class="btn-reset" onclick="resetAllAnswers()">🔄 Reset Worksheet</button>
+        </div>
+
+        <!-- Score Summary -->
+        <div class="score-summary" id="scoreSummary">
+            <span id="scoreText"></span>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // ========== COLLOCATION DATA ==========
+        const collocations = [
+            { phrase: 'take a risk', meaning: 'do something that involves danger or uncertainty' },
+            { phrase: 'launch a campaign', meaning: 'start an organised effort to achieve a goal' },
+            { phrase: 'draw a conclusion', meaning: 'reach a decision after thinking about facts' },
+            { phrase: 'raise awareness', meaning: 'increase public knowledge about an issue' },
+            { phrase: 'play a role', meaning: 'be involved in something; have an effect' },
+            { phrase: 'make an effort', meaning: 'try hard to do something' },
+            { phrase: 'pose a challenge', meaning: 'present a difficulty or problem' },
+            { phrase: 'address an issue', meaning: 'deal with or tackle a problem' },
+            { phrase: 'take into account', meaning: 'consider something when making a decision' },
+            { phrase: 'hold a view', meaning: 'have a particular opinion or belief' },
+            { phrase: 'conduct research', meaning: 'carry out a systematic investigation' },
+            { phrase: 'reach a consensus', meaning: 'come to a general agreement' },
+            { phrase: 'commit a crime', meaning: 'do something illegal' },
+            { phrase: 'express concern', meaning: 'voice worry or unease about something' },
+            { phrase: 'trigger a response', meaning: 'cause a reaction or reply' },
+            { phrase: 'shed light on', meaning: 'clarify or explain something unclear' },
+            { phrase: 'break the mould', meaning: 'do something in a completely new way' },
+            { phrase: 'bridge the gap', meaning: 'reduce the difference between two things' },
+            { phrase: 'meet a deadline', meaning: 'complete something by the required time' },
+            { phrase: 'set a precedent', meaning: 'establish a standard for future actions' }
+        ];
+
+        // ========== EXERCISE DATA ==========
+        const exercises = [
+            { num: 1, colloc: 'take a risk', basic: 'The entrepreneur decided to do something dangerous with her savings.',
+                answer: 'The entrepreneur decided to <strong>take a risk</strong> with her savings.' },
+            { num: 2, colloc: 'launch a campaign', basic: 'The charity started an organised effort to reduce plastic waste.',
+                answer: 'The charity <strong>launched a campaign</strong> to reduce plastic waste.' },
+            { num: 3, colloc: 'draw a conclusion', basic: 'After reviewing the data, the researchers reached a decision about its significance.',
+                answer: 'After reviewing the data, the researchers <strong>drew a conclusion</strong> about its significance.' },
+            { num: 4, colloc: 'raise awareness', basic: 'The documentary increased public knowledge about climate change.',
+                answer: 'The documentary <strong>raised awareness</strong> of climate change.' },
+            { num: 5, colloc: 'play a role', basic: 'Parental involvement is involved in a child\'s academic success.',
+                answer: 'Parental involvement <strong>plays a role</strong> in a child\'s academic success.' },
+            { num: 6, colloc: 'make an effort', basic: 'The government tried hard to improve public transport.',
+                answer: 'The government <strong>made an effort</strong> to improve public transport.' },
+            { num: 7, colloc: 'pose a challenge', basic: 'The new regulations presented a difficulty for small businesses.',
+                answer: 'The new regulations <strong>posed a challenge</strong> for small businesses.' },
+            { num: 8, colloc: 'address an issue', basic: 'The committee finally dealt with the problem of funding shortages.',
+                answer: 'The committee finally <strong>addressed the issue</strong> of funding shortages.' },
+            { num: 9, colloc: 'take into account', basic: 'We must consider the financial implications before deciding.',
+                answer: 'We must <strong>take into account</strong> the financial implications before deciding.' },
+            { num: 10, colloc: 'hold a view', basic: 'Many economists have the opinion that inflation will rise.',
+                answer: 'Many economists <strong>hold the view</strong> that inflation will rise.' },
+            { num: 11, colloc: 'conduct research', basic: 'The university carried out a systematic investigation into renewable energy.',
+                answer: 'The university <strong>conducted research</strong> into renewable energy.' },
+            { num: 12, colloc: 'reach a consensus', basic: 'After hours of debate, the board came to a general agreement.',
+                answer: 'After hours of debate, the board <strong>reached a consensus</strong>.' },
+            { num: 13, colloc: 'commit a crime', basic: 'The suspect did something illegal under desperate circumstances.',
+                answer: 'The suspect <strong>committed a crime</strong> under desperate circumstances.' },
+            { num: 14, colloc: 'express concern', basic: 'Several parents voiced worry about the new curriculum.',
+                answer: 'Several parents <strong>expressed concern</strong> about the new curriculum.' },
+            { num: 15, colloc: 'trigger a response', basic: 'The controversial article caused a reaction from the public.',
+                answer: 'The controversial article <strong>triggered a response</strong> from the public.' },
+            { num: 16, colloc: 'shed light on', basic: 'The investigation clarified the reasons behind the financial scandal.',
+                answer: 'The investigation <strong>shed light on</strong> the reasons behind the financial scandal.' },
+            { num: 17, colloc: 'break the mould', basic: 'The architect did something completely new with the design of the museum.',
+                answer: 'The architect <strong>broke the mould</strong> with the design of the museum.' },
+            { num: 18, colloc: 'bridge the gap', basic: 'The scholarship programme reduced the difference between rich and poor students.',
+                answer: 'The scholarship programme <strong>bridged the gap</strong> between rich and poor students.' },
+            { num: 19, colloc: 'meet a deadline', basic: 'The team completed the project by the required time despite the obstacles.',
+                answer: 'The team <strong>met the deadline</strong> despite the obstacles.' },
+            { num: 20, colloc: 'set a precedent', basic: 'The court ruling established a standard for future similar cases.',
+                answer: 'The court ruling <strong>set a precedent</strong> for future similar cases.' }
+        ];
+
+        // ========== BUILD COLLOCATION GRID ==========
+        function buildCollocGrid() {
+            const grid = document.getElementById('collocGrid');
+            let html = '';
+            collocations.forEach(c => {
+                html += `
+                <div class="colloc-card">
+                    <span class="colloc-phrase">${c.phrase}</span>
+                    <span class="colloc-meaning">${c.meaning}</span>
+                </div>`;
+            });
+            grid.innerHTML = html;
+        }
+
+        // ========== BUILD EXERCISES ==========
+        function buildExercises() {
+            const container = document.getElementById('exercisesContainer');
+            let html = '';
+            exercises.forEach(ex => {
+                html += `
+                <div class="exercise-item" id="exItem${ex.num}">
+                    <div class="exercise-header">
+                        <div class="exercise-num">${ex.num}</div>
+                        <span class="target-colloc">🎯 ${ex.colloc}</span>
+                    </div>
+                    <p class="basic-sentence"><strong>Basic:</strong> ${ex.basic}</p>
+                    <input type="text" class="answer-input" id="answer${ex.num}" placeholder="Write your upgraded academic sentence here..." oninput="handleInput(${ex.num})">
+                </div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        // ========== HANDLE INPUT ==========
+        function handleInput(num) {
+            const input = document.getElementById('answer' + num);
+            const exItem = document.getElementById('exItem' + num);
+            if (input.value.trim() !== '') {
+                exItem.classList.add('answered');
+                input.classList.remove('correct', 'incorrect');
+            } else {
+                exItem.classList.remove('answered');
+                input.classList.remove('correct', 'incorrect');
+            }
+            updateProgress();
+        }
+
+        function updateProgress() {
+            let answered = 0;
+            for (let i = 1; i <= 20; i++) {
+                const input = document.getElementById('answer' + i);
+                if (input && input.value.trim() !== '') answered++;
+            }
+            const pct = Math.round((answered / 20) * 100);
+            document.getElementById('progressBar').style.width = pct + '%';
+            document.getElementById('progressText').textContent = answered + ' / 20 completed';
+        }
+
+        // ========== CHECK ANSWERS ==========
+        function checkAllAnswers() {
+            let correctCount = 0;
+            for (let i = 1; i <= 20; i++) {
+                const input = document.getElementById('answer' + i);
+                const ex = exercises[i - 1];
+                if (!input) continue;
+                const userAnswer = input.value.trim().toLowerCase();
+                // Simple check: does it contain the core collocation phrase?
+                const collocLower = ex.colloc.toLowerCase();
+                // Also check for common conjugated forms
+                const collocVariants = [collocLower];
+                // Add past tense variants
+                if (collocLower === 'take a risk') collocVariants.push('took a risk', 'taking a risk');
+                if (collocLower === 'launch a campaign') collocVariants.push('launched a campaign', 'launching a campaign');
+                if (collocLower === 'draw a conclusion') collocVariants.push('drew a conclusion', 'drawing a conclusion');
+                if (collocLower === 'raise awareness') collocVariants.push('raised awareness', 'raising awareness');
+                if (collocLower === 'play a role') collocVariants.push('played a role', 'plays a role', 'playing a role');
+                if (collocLower === 'make an effort') collocVariants.push('made an effort', 'making an effort');
+                if (collocLower === 'pose a challenge') collocVariants.push('posed a challenge', 'poses a challenge', 'posing a challenge');
+                if (collocLower === 'address an issue') collocVariants.push('addressed the issue', 'addressed an issue', 'addressing the issue', 'addressing an issue');
+                if (collocLower === 'take into account') collocVariants.push('took into account', 'taken into account', 'taking into account');
+                if (collocLower === 'hold a view') collocVariants.push('held a view', 'holds a view', 'holding a view');
+                if (collocLower === 'conduct research') collocVariants.push('conducted research', 'conducting research');
+                if (collocLower === 'reach a consensus') collocVariants.push('reached a consensus', 'reaching a consensus');
+                if (collocLower === 'commit a crime') collocVariants.push('committed a crime', 'committing a crime');
+                if (collocLower === 'express concern') collocVariants.push('expressed concern', 'expressing concern');
+                if (collocLower === 'trigger a response') collocVariants.push('triggered a response', 'triggering a response');
+                if (collocLower === 'shed light on') collocVariants.push('sheds light on', 'shedding light on');
+                if (collocLower === 'break the mould') collocVariants.push('broke the mould', 'breaking the mould');
+                if (collocLower === 'bridge the gap') collocVariants.push('bridged the gap', 'bridging the gap');
+                if (collocLower === 'meet a deadline') collocVariants.push('met a deadline', 'meeting a deadline');
+                if (collocLower === 'set a precedent') collocVariants.push('sets a precedent', 'setting a precedent');
+
+                const containsColloc = collocVariants.some(v => userAnswer.includes(v));
+                const isNotEmpty = userAnswer !== '';
+
+                if (isNotEmpty && containsColloc) {
+                    input.classList.add('correct');
+                    input.classList.remove('incorrect');
+                    correctCount++;
+                } else if (isNotEmpty) {
+                    input.classList.add('incorrect');
+                    input.classList.remove('correct');
+                } else {
+                    input.classList.remove('correct', 'incorrect');
+                }
+            }
+
+            const summary = document.getElementById('scoreSummary');
+            const scoreText = document.getElementById('scoreText');
+            summary.classList.add('show');
+            if (correctCount === 20) {
+                scoreText.innerHTML = '🎉 <strong>Perfect!</strong> All 20 collocations used correctly. You are ready for C1 academic writing.';
+                summary.style.background = '#eafaf1';
+                summary.style.borderLeft = '4px solid #2ecc71';
+            } else if (correctCount >= 14) {
+                scoreText.innerHTML = `👍 <strong>Good effort!</strong> ${correctCount}/20 correct. Review the ${20 - correctCount} marked items and try again.`;
+                summary.style.background = '#fef9f0';
+                summary.style.borderLeft = '4px solid #d4a853';
+            } else {
+                scoreText.innerHTML = `📚 <strong>Keep practising!</strong> ${correctCount}/20 correct. Revisit the collocation grid and study the model answers.`;
+                summary.style.background = '#fef5f5';
+                summary.style.borderLeft = '4px solid #e74c3c';
+            }
+            summary.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // ========== REVEAL ANSWERS ==========
+        function revealAllAnswers() {
+            for (let i = 1; i <= 20; i++) {
+                const input = document.getElementById('answer' + i);
+                const ex = exercises[i - 1];
+                if (!input) continue;
+                // Strip HTML tags for the input value
+                const plainAnswer = ex.answer.replace(/<[^>]*>/g, '');
+                input.value = plainAnswer;
+                input.classList.add('correct');
+                input.classList.remove('incorrect');
+                const exItem = document.getElementById('exItem' + i);
+                if (exItem) exItem.classList.add('answered');
+            }
+            updateProgress();
+            showToast('🔍 All model answers revealed.');
+        }
+
+        // ========== RESET ==========
+        function resetAllAnswers() {
+            for (let i = 1; i <= 20; i++) {
+                const input = document.getElementById('answer' + i);
+                if (!input) continue;
+                input.value = '';
+                input.classList.remove('correct', 'incorrect');
+                const exItem = document.getElementById('exItem' + i);
+                if (exItem) exItem.classList.remove('answered');
+            }
+            updateProgress();
+            const summary = document.getElementById('scoreSummary');
+            summary.classList.remove('show');
+            showToast('🔄 Worksheet reset. Start fresh!');
+        }
+
+        // ========== TOAST ==========
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2500);
+        }
+
+        // ========== DOWNLOAD WORD ANSWER SHEET ==========
+        function downloadWordAnswerSheet() {
+            const now = new Date();
+            const dateStr = now.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+            const timeStr = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+
+            // Build student answers rows
+            let studentRows = '';
+            for (let i = 1; i <= 20; i++) {
+                const input = document.getElementById('answer' + i);
+                const studentAnswer = input ? input.value.trim() : '';
+                const ex = exercises[i - 1];
+                const modelAnswer = ex.answer.replace(/<[^>]*>/g, '');
+                studentRows += `
+                <tr>
+                    <td>${i}</td>
+                    <td><strong>${ex.colloc}</strong></td>
+                    <td style="color:#4a6a9a;font-style:italic;">${ex.basic}</td>
+                    <td>${studentAnswer || '<span style="color:#b8c8dc;">[unanswered]</span>'}</td>
+                    <td style="color:#2ecc71;">${modelAnswer}</td>
+                </tr>`;
+            }
+
+            const wordHTML = `
+            <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+            <head><meta charset="UTF-8"><title>C1 Collocation Worksheet - Answer Sheet</title>
+            <style>
+                body{font-family:'Times New Roman',serif;padding:30px;color:#0a1628;line-height:1.7;}
+                h1{color:#1a3a6b;border-bottom:3px solid #1a3a6b;padding-bottom:10px;font-size:1.5rem;}
+                h2{color:#2c5f9e;font-size:1.2rem;margin-top:22px;}
+                h3{color:#1a3a6b;font-size:1rem;margin-top:16px;}
+                table{width:100%;border-collapse:collapse;margin:16px 0;font-size:0.85rem;}
+                th,td{border:1px solid #555;padding:7px 9px;text-align:left;vertical-align:top;}
+                th{background:#0f1f3d;color:#fff;font-weight:600;}
+                .colloc-col{width:18%;}
+                .basic-col{width:30%;}
+                .answer-col{width:26%;}
+                .model-col{width:26%;}
+                .num-col{width:5%;text-align:center;}
+                .section-note{color:#4a6a9a;font-size:0.9rem;margin-top:6px;}
+                .footer-note{color:#4a6a9a;font-size:0.85rem;margin-top:20px;font-style:italic;}
+                .green{color:#2ecc71;font-weight:600;}
+                .red{color:#e74c3c;}
+</style></head>
+<body>
+    <h1>📝 C1 Collocation Transformation — Answer Sheet</h1>
+    <p><strong>Date:</strong> ${dateStr} at ${timeStr} | <strong>Week 1 · 20 Academic Collocations</strong></p>
+    <p class="section-note">This document contains your submitted answers alongside the model answers for comparison.</p>
+
+    <h2>📋 Collocation Reference List</h2>
+    <table>
+        <thead><tr><th>#</th><th>Collocation</th><th>Meaning</th></tr></thead>
+        <tbody>
+            ${collocations.map((c, i) => `<tr><td>${i+1}</td><td><strong>${c.phrase}</strong></td><td>${c.meaning}</td></tr>`).join('')}
+        </tbody>
+    </table>
+
+    <h2>✏️ Transformation Exercises — Your Answers vs. Model Answers</h2>
+    <table>
+        <thead>
+            <tr><th class="num-col">#</th><th class="colloc-col">Target Collocation</th><th class="basic-col">Basic Sentence</th><th class="answer-col">Your Answer</th><th class="model-col">Model Answer</th></tr>
+        </thead>
+        <tbody>
+            ${studentRows}
+        </tbody>
+    </table>
+
+    <h3>💡 Key Learning Points</h3>
+    <ul>
+        <li>Collocations are fixed or semi‑fixed word partnerships that sound natural to native speakers.</li>
+        <li>Using the correct collocation elevates your writing from B1/B2 to C1 level.</li>
+        <li>Pay attention to verb tense — conjugate the collocation verb to match the context.</li>
+        <li>Some collocations have flexible word order (e.g., "take X into account" vs. "take into account X").</li>
+        <li>Practise these 20 collocations until they become automatic in your academic writing.</li>
+    </ul>
+
+    <p class="footer-note">Generated by Cambridge C1 Writing System · Week 1 Tutor Plan · Collocation Transformation Worksheet</p>
+</body></html>`;
+
+const blob = new Blob([wordHTML], { type: 'application/msword' });
+const url = URL.createObjectURL(blob);
+const a = document.createElement('a');
+a.href = url;
+a.download = 'C1_Collocation_Worksheet_Answers_' + dateStr.replace(/\s/g, '_') + '.doc';
+document.body.appendChild(a);
+a.click();
+document.body.removeChild(a);
+URL.revokeObjectURL(url);
+showToast('✅ Answer sheet downloaded as Word document!');
+}
+
+// ========== INIT ==========
+document.addEventListener('DOMContentLoaded', function() {
+buildCollocGrid();
+buildExercises();
+updateProgress();
+});
+</script>
+</body>
+</html>
